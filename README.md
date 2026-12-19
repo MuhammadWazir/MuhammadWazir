@@ -2,22 +2,18 @@
 
 ## I make slow software fast and reliable.
 
-I'm a software engineer at **FADEL** in Beirut, working on the Java and Python services behind a platform that helps brands manage the rights to their images and videos. Some days that means getting a slow job to finish in a fraction of the time. Other days it's pulling services apart so one failure doesn't drag down the rest, or adding the monitoring that shows us what broke and where.
+I'm a full-stack software engineer in Beirut. I work on the whole product, from the database to the screen, plus the AI and the tests.
 
-### Things I've made
+**Backend:** APIs and microservices in Python and Java, with FastAPI, Spring Boot and PostgreSQL.
 
-**A website that talks back.** Give it a link, and within an hour the site has its own chat and voice agent. I built the first version as the only engineer.
+**Frontend:** React apps, from chat widgets to a live webcam coach.
 
-**An analyst you can just ask.** An AI assistant for social media data, so a marketing team can ask a question instead of digging through charts. I built it from scratch as the only AI engineer.
+**AI:** chat and voice agents that use your own data, built with LangGraph, RAG and MCP.
 
-**A card API that knows when to say no.** It checks the card, the expiry date and the balance before any money moves. I built it in Spring Boot as an intern at Areeba.
+**Test automation:** end-to-end tests with Playwright and TypeScript.
 
-**A coach that watches your form.** Work out in front of your webcam and it tells you when your knees or back are off. Built with one teammate, and it took 2nd place among LAU's computer science capstone projects.
+**Speed and reliability:** faster jobs, message queues and monitoring, on AWS with Docker and New Relic.
 
-### What I reach for
-
-`Python` `Java` `Spring Boot` `FastAPI` `PostgreSQL` `AWS` `Docker` `LangGraph` `Playwright`
-
-### Say hi
+**Award:** 2nd place among LAU's computer science capstone projects, for an AI coach that checks your workout form.
 
 Got something slow, broken or not built yet? [Find me on LinkedIn](https://linkedin.com/in/muhammad-el-wazir).
