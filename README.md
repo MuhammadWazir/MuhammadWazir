@@ -1,8 +1,6 @@
 <img src="banner.svg" width="100%" alt="Muhammad El Wazir, spelled out in glowing dots">
 
-## I make slow software fast, and fragile software boring.
-
-Boring as in: it runs, it scales, and nobody's phone rings at night.
+## I make slow software fast and reliable.
 
 I'm a software engineer at **FADEL** in Beirut, working on the Java and Python services behind a platform that helps brands manage the rights to their images and videos. Some days that means getting a slow job to finish in a fraction of the time. Other days it's pulling services apart so one failure doesn't drag down the rest, or adding the monitoring that shows us what broke and where.
 
