@@ -1,20 +1,23 @@
-<img src="banner.svg" width="100%" alt="Muhammad El Wazir, software engineer in Beirut. An animation compares jobs running one at a time with the same jobs running in parallel.">
+<img src="banner.svg" width="100%" alt="Muhammad El Wazir, spelled out in dots as a crawler spreads across the screen and finds the letters">
 
-### Hi, I'm Muhammad. I make slow systems fast.
+## I build software that reads the internet.
 
-I'm a software engineer at **FADEL**, where I work on the Java and Python services behind a digital rights platform: web crawling, image and video matching, and the queues and monitoring that keep it all running.
+Crawlers that go and look. Matchers that recognize an image or a video when they see it again. AI agents that answer questions about a site they've just read. And when production breaks, I'm one of the people who finds out why.
 
-**Before that, I:**
+By day I'm a software engineer at **FADEL** in Beirut, working on a platform that shows brands where their images and videos are being used across the web.
 
-- Built the foundation of an AI platform that turns a website into a chat and voice agent, as the only engineer
-- Built an AI assistant for social media analytics from scratch with LangGraph and MCP
-- Won 2nd place among LAU's computer science capstone projects, in a team of two, with a coach that checks your exercise form in the browser
+### Things I've made
 
-**What I work with:**
+**A website that talks back.** Give it a link, and within an hour the site has its own chat and voice agent. I built the first version as the only engineer.
 
-- **Backend:** Python, FastAPI, Java, Spring Boot, PostgreSQL
-- **Crawling:** Playwright, Scrapy
-- **AI:** LangGraph, RAG, MCP
-- **Running it all:** AWS, Docker, SQS, RabbitMQ, New Relic
+**An analyst you can just ask.** An AI assistant for social media data, so a marketing team can ask a question instead of digging through charts. I built it from scratch as the only AI engineer.
 
-Want to talk about backend systems, crawlers or AI agents? [Message me on LinkedIn](https://linkedin.com/in/muhammad-el-wazir).
+**A coach that watches your form.** Work out in front of your webcam and it tells you when your knees or back are off. Built with one teammate, and it took 2nd place among LAU's computer science capstone projects.
+
+### What I reach for
+
+`Python` `Java` `FastAPI` `Spring Boot` `Playwright` `LangGraph` `PostgreSQL` `Docker` `AWS`
+
+### Say hi
+
+Got something slow, broken or worth crawling? [Find me on LinkedIn](https://linkedin.com/in/muhammad-el-wazir).
